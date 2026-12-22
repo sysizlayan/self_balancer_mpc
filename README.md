@@ -105,10 +105,18 @@ The linearized force and pitch equations couple forward and angular
 acceleration. The gravity term reinforces a lean away from upright.
 
 $$
-\begin{bmatrix} M & c \\ c & J \end{bmatrix}
-\begin{bmatrix} \dot{v} \\ \dot{\omega} \end{bmatrix}
-=
-\begin{bmatrix} F \\ cg\theta \end{bmatrix}.
+\begin{bmatrix}
+M & c \\
+c & J
+\end{bmatrix}
+\begin{bmatrix}
+\dot{v} \\
+\dot{\omega}
+\end{bmatrix} =
+\begin{bmatrix}
+F \\
+cg\theta
+\end{bmatrix}.
 $$
 
 Solving for the accelerations and applying forward Euler with controller
@@ -124,7 +132,12 @@ A_d =
 \end{bmatrix},
 \qquad
 B_d = \frac{2GT_s}{rD}
-\begin{bmatrix} 0 \\ 0 \\ J \\ -c \end{bmatrix}.
+\begin{bmatrix}
+0 \\
+0 \\
+J \\
+-c
+\end{bmatrix}.
 $$
 
 The generator reads the physical parameters and $T_s$ from
