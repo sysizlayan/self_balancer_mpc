@@ -51,7 +51,7 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     Core/Src/teleop_receiver.c
     Core/Src/imu.c
     Core/Src/motor_position_encoder.c
-    newlib_lock_glue.c
+    Core/ThreadSafe/newlib_lock_glue.c
 )
 
 # Add include paths
